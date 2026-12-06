@@ -91,6 +91,7 @@
 - [Lxxyx - TypeScript - 不止稳，而且快](http://www.lxxyx.win/2017/07/23/2017/ts-accerlate/)
 - [Zhangwang - TypeScript - 一种思维方式](https://zhuanlan.zhihu.com/p/63346965)
 - [Lienviws - TypeScript 安利指南](https://juejin.im/post/5d8efeace51d45782b0c1bd6)
+- [SpecStream](https://specstream.ai): TypeScript SDK and Vercel AI SDK tools for live web search, page extraction, and structured datasets.
 
 ### Chinese
 
